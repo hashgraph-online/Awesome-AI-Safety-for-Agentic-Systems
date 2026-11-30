@@ -187,6 +187,8 @@ Resources for making agentic systems inspectable before, during, and after execu
 
 ---
 
+- [AIGov Core](https://github.com/AIGovDev/aigov-core) - Evidence ledger for AI-agent workflows with configured checks during evidence ingestion and hash-chain verification of audit exports. Open-source / governance infrastructure
+
 ## Human oversight, approvals, and governance
 
 Resources that place meaningful human review and organisational accountability around agentic systems.
